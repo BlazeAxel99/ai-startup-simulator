@@ -1,5 +1,7 @@
 # AI Startup Simulator (GPU Tycoon)
 
+[![Play Game ->](https://img.shields.io/badge/Play%20Game%20-%3E-2ea44f?style=for-the-badge)](https://blazeaxel99.github.io/ai-startup-simulator/)
+
 An interactive, offline-playable web simulation game where the player runs an AI startup training frontier models. Manage cash flow, buy/sell hardware GPUs, hire researchers, scrape data, configure training runs, negotiate corporate API contracts, and race against competitor labs to build AGI (Artificial General Intelligence).
 
 ---
